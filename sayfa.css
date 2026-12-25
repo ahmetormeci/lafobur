@@ -1,0 +1,21 @@
+/* Destek ve gizlilik sayfaları. Renkler ve başlık yazısı oyundakiyle aynı; klasör tek başına yayınlanabilir. */
+@font-face{font-family:"Titan One";src:url(yazi/TitanOne-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Rammetto One";src:url(yazi/RammettoOne-Regular.ttf) format("truetype");font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{--ink:#2a0f2e;font:400 1.0625rem/1.55 system-ui,sans-serif;color:var(--ink);background:#ff6a3d;padding:1rem max(.75rem,env(safe-area-inset-left)) 2.5rem}
+/* Yutan sayfanın arkasından bakar. */
+.goz{display:block;width:min(11rem,55vw);margin:0 auto -1.5rem}
+main{position:relative;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto;max-width:42rem;margin:0 auto;background:#fff6d8;border:.4rem solid var(--ink);border-radius:1.75rem;padding:1.5rem clamp(1rem,5vw,2.5rem) 2rem}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.25rem;font-weight:700}
+nav a{display:inline-flex;min-width:0;align-items:center;min-height:2.75rem}
+h1,h2{font-family:"Titan One","Rammetto One",system-ui,sans-serif;font-weight:400;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(1.75rem,8vw,2.5rem);margin:.75rem 0 .5rem}
+h2{font-size:1.25rem;margin:1.75rem 0 .35rem}
+p+p,ul+p{margin-top:.6rem}
+ul{padding-left:1.25rem;margin-top:.35rem}
+a{color:inherit;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible{outline:.2rem solid var(--ink);outline-offset:.15rem;border-radius:.25rem}
+.yaz{background:#ffc42e;border-radius:1rem;padding:1rem 1.15rem;margin-top:1rem}
+.yaz a{font-weight:700}
+.tarih{font-size:.95rem}
